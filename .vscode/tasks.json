@@ -7,8 +7,8 @@
             "args": [
                 "-fdiagnostics-color=always",
                 "-g",
-                //"${file}",
-                "*.c", //所有的.c文件
+                "${file}",
+                //"*.c", //所有的.c文件
                 "-o",
                 "${fileDirname}\\${fileBasenameNoExtension}.exe",
                 ""
